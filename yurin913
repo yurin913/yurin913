@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>── ⋆⋅☆⋅⋆ ──30 days with reasons── ⋆⋅☆⋅⋆ ── </title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:url("kedi.jpg") no-repeat center center fixed;
+    background-size:cover;
+    font-family:'Pacifico',cursive;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+}
+
+h1{
+    font-size:60px;
+    margin-top:40px;
+}
+
+/* 5x6 GRID */
+.container{
+    display:grid;
+    grid-template-columns:repeat(6,80px);
+    grid-template-rows:repeat(5,60px);
+    gap:15px;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.container button{
+    border:none;
+    border-radius:15px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    transition:0.3s;
+}
+
+.container button:hover{
+    transform:scale(1.1);
+}
+
+#messageBox{
+    margin-top:25px;
+    font-size:22px;
+}
+
+/* YILDIZ BUTON */
+#starBtn{
+    position:fixed;
+    right:25px;
+    top:25px;
+    width:60px;
+    height:60px;
+    background:gold;
+    clip-path:polygon(
+        50% 0%, 61% 35%, 98% 35%,
+        68% 57%, 79% 91%,
+        50% 70%, 21% 91%,
+        32% 57%, 2% 35%,
+        39% 35%
+    );
+    cursor:pointer;
+}
+
+/* PANEL */
+#letterPanel{
+    position:fixed;
+    right:-400px;
+    top:0;
+    width:350px;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    padding:30px;
+    transition:0.5s;
+    overflow:auto;
+}
+
+#letterPanel.open{
+    right:0;
+}
+
+/* SOL ÜST SORU BUTONU */
+#loveCorner{
+    position:fixed;
+    top:20px;
+    left:20px;
+    z-index:1000;
+}
+
+#questionBtn{
+    padding:10px 15px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#loveBox{
+    display:none;
+    margin-top:10px;
+}
+
+/* EVET BUTONU (YAVAŞ KAÇMA) */
+#yesBtn{
+    margin-top:10px;
+    padding:10px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    position:absolute;
+    transition: all 0.6s ease; /* Yavaş hareket */
+}
+
+/* MOR UÇAN KALPLER */
+.heart{
+    position:fixed;
+    width:15px;
+    height:15px;
+    background:#a020f0;
+    transform:rotate(-45deg);
+    animation:float 3s linear forwards;
+}
+
+.heart:before,
+.heart:after{
+    content:"";
+    width:15px;
+    height:15px;
+    background:#a020f0;
+    border-radius:50%;
+    position:absolute;
+}
+
+.heart:before{ top:-8px; left:0; }
+.heart:after{ left:8px; top:0; }
+
+@keyframes float{
+    0%{opacity:1; transform:translateY(0) rotate(-45deg);}
+    100%{opacity:0; transform:translateY(-300px) rotate(-45deg);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>── ⋆⋅☆⋅⋆ ──30 days with reasons── ⋆⋅☆⋅⋆ ── </h1>
+
+<div class="container" id="buttons"></div>
+<div id="messageBox"></div>
+
+<div id="starBtn"></div>
+
+<div id="letterPanel">
+<p>
+sevgilim! 1. ayımız kutlu olsun......yj.exe olduğumu biliyom ama bugün subin.exe olasımız geldi o yüzden böyle bi fikir aklıma geldi. seni .ok seviyom inş bu 11. ayımız 111. ayımız 1111. ayımız diye çok çok devam eder.....pcden yaptığım için emoji ya da gif ekleyemiyom üzgnm. sni kocaman öpüyom ve sarılıyom
+⠀⠀⠀⠀⠀⠀⠀⣀⡄⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠐⢿⠓⠀⢀⡴⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠹⡒⠤⣀⡀⠀⢀⡴⠋⢠⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠱⡀⠀⠉⠑⠋⠀⠀⣸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢱⡄⠀⠀⠀⠀⠀⠉⠒⠤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⡴⠋⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣈⠵⠦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢀⡤⠋⣀⣀⣀⣤⠀⠀⠀⢰⠋⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠈⠉⠁⠀⠀⠀⠀⢧⠀⠀⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⢐⣶⣆⠀⠀⢠⠈⢇⢰⠃⠀⠀⠀⠀⠀⠀⢀⠀⠀⠀⠀⠀⣰⡄⠀⠀⠀⠀⠀⠀
+⠀⠈⠙⠀⠀⠀⣏⣧⠈⠟⠀⠀⠀⠀⠀⠀⠽⡿⠆⠀⠀⠀⢀⣿⣿⣦⣶⣶⠟⠀⠀
+⠀⠀⠀⠀⣀⣸⣿⣯⢧⠤⢤⣤⣴⠦⠀⠀⠀⠁⠀⠀⠛⠿⣿⣿⣿⣿⣿⡁⠀⠀⠀
+⠀⠙⠯⡻⣿⣿⣿⣿⣿⣿⡿⠟⠁⠀⠰⣄⣠⡇⠀⠀⠀⠀⢸⣿⡿⠛⠛⠿⣆⠀⠀
+⠀⠀⠀⠈⢻⣿⣿⣿⣿⣿⠁⠀⠀⠀⣠⢿⣿⠟⠒⠀⠀⠀⠸⠊⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⡾⣿⠿⠺⢝⡯⢧⠀⠀⠀⠀⠀⠻⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢼⠓⠁⠀⠀⠀⠉⠺⠆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⢿⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡜⠈⡇⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢟⡒⠒⠛⠁⠀⠘⠒⠒⢲⡶⠂⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⡆⠀⠈⢢⠀⠀⠀⠀⡤⠚⠁⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⠉⠀⢠⠇⢀⡤⣀⠀⢳⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡿⠊⠁⠀⠈⠳⣼⡄⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡄⠀⣀⠀⠀⢀⣄⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠶⢾⣿⣟⠁⠀⠀⠺⡟⠃
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡏⢉⠓⠀⠀⠀⠀⠀
+</p>
+</div>
+
+<div id="loveCorner">
+    <button id="questionBtn">?</button>
+    <div id="loveBox">
+        <h2>Beni seviyo musun?</h2>
+        <button id="yesBtn">Evet</button>
+    </div>
+</div>
+
+<script>
+
+const reasons = [
+"I love her when she smiles like she doesn’t even realize how beautiful she is.",
+"I love her when she laughs at the smallest, silliest things.",
+"I love her when she talks about something she’s passionate about.",
+"I love her when she looks at me with those soft eyes.",
+"I love her when she gets excited and can’t hide it.",
+"I love her when she cares a little too much.",
+"I love her when she tries to act strong but is secretly soft.",
+"I love her when she remembers tiny details about me.",
+"I love her when she sends random messages just because she misses me.",
+"I love her when she overthinks and still tries her best.",
+"I love her when she gets shy for no reason.",
+"I love her when she is safest place.",
+"I love her when she comforts me without even trying.",
+"I love her when she makes ordinary days feel special.",
+"I love her when she talks about our future like it’s already written.",
+"I love her when she teases me just to see me react.",
+"I love her when she hugs like she never wants to let go.",
+"I love her when she cuddles me while we’re talking.",
+"I love her when she gets protective in the cutest way.",
+"I love her when she believes in me more than I believe in myself.",
+"I love her when she sends voice notes instead of texts.",
+"I love her when she is just herself.",
+"I love her when she smiles after I compliment her.",
+"I love her when she always with me no matter what.",
+"I love her when she says my name softly.",
+"I love her when she makes me feel safe without even knowing it.",
+"I love her when she acts clingy in the sweetest way.",
+"I love her when she looks at me like I’m her whole world.",
+"I love her when she exists exactly the way she is.",
+"I love her."
+];
+
+const container=document.getElementById("buttons");
+const messageBox=document.getElementById("messageBox");
+
+reasons.forEach((text,index)=>{
+    let btn=document.createElement("button");
+    btn.innerText=index+1;
+    btn.onclick=()=>messageBox.innerText=text;
+    container.appendChild(btn);
+});
+
+/* STAR PANEL */
+document.getElementById("starBtn").onclick=function(){
+    document.getElementById("letterPanel").classList.toggle("open");
+};
+
+/* SORU SİSTEMİ */
+const questionBtn=document.getElementById("questionBtn");
+const loveBox=document.getElementById("loveBox");
+const yesBtn=document.getElementById("yesBtn");
+
+questionBtn.onclick=function(){
+    loveBox.style.display="block";
+};
+
+/* YAVAŞ KAÇAN EVET */
+yesBtn.addEventListener("mouseover",()=>{
+
+    const maxX = window.innerWidth - yesBtn.offsetWidth - 20;
+    const maxY = window.innerHeight - yesBtn.offsetHeight - 20;
+
+    const newX = Math.random() * maxX;
+    const newY = Math.random() * maxY;
+
+    yesBtn.style.left = newX + "px";
+    yesBtn.style.top = newY + "px";
+});
+
+/* EVET BASINCA */
+yesBtn.onclick=function(){
+
+    for(let i=0;i<30;i++){
+        let heart=document.createElement("div");
+        heart.classList.add("heart");
+
+        heart.style.left=Math.random()*window.innerWidth+"px";
+        heart.style.top=window.innerHeight-50+"px";
+
+        document.body.appendChild(heart);
+        setTimeout(()=>heart.remove(),3000);
+    }
+
+    window.location.href="https://www.youtube.com/watch?v=6kdFzOdTjuE";
+};
+
+</script>
+
+</body>
+</html>
